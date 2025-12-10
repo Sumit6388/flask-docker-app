@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  python_app:
+    build: ./Python_app_docker
+    container_name: Python_flask
+    ports:
+      - "8000:8000"
+
